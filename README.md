@@ -1,7 +1,3 @@
-Here is a **clean, copy-paste-ready README.md** **only for the Backend** of your Role-Based Auth project.
-
----
-
 # **🚀 Role-Based Authentication Backend (Node.js + Express + MongoDB)**
 
 This is the backend for the **Role-Based Authentication System** built using **Node.js, Express, MongoDB, JWT**, and **bcrypt**.
